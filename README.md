@@ -6,6 +6,7 @@ Senior software engineer building backend APIs, distributed systems, cloud platf
 - **Xcelsior**
 - **PixelEnhance Labs**
 - **PixelSpark (iOS/Android)**
+- **Headmesh**
   
 ## Working across
 Python • React • Next.js • Node.js • Swift • Kotlin • PostgreSQL • Docker • Linux
