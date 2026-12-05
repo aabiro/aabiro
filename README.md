@@ -17,3 +17,4 @@ Backend systems • Platform architecture • Developer tooling • Mobile produ
 ## Links
 - [LinkedIn](https://www.linkedin.com/in/aabiro/)
 - [Personal Portfolio Website](https://aabiro.github.io/)
+- [Hugging Face](https://huggingface.co/aabiro)
